@@ -41,7 +41,7 @@
 //!
 //! For more advanced usage, see [list_fonts] and the [Pattern] type.
 //!
-//! See the [examples directory in the repository](https://github.com/yeslogic/fontconfig-rs/blob/master/examples/fc-list.rs)
+//! See the [examples directory in the repository](https://github.com/yeslogic/fontconfig-rs/tree/master/fontconfig/examples)
 //! for more examples.
 //!
 //! ### Cargo Features
@@ -245,9 +245,9 @@ impl Font {
 
 /// A safe wrapper around fontconfig's `FcPattern`.
 ///
-/// See the [fc-match example](https://github.com/yeslogic/fontconfig-rs/blob/master/examples/fc-match.rs)
+/// See the [fc-match example](https://github.com/yeslogic/fontconfig-rs/blob/master/fontconfig/examples/fc-match.rs)
 /// and
-/// [fc-list example](https://github.com/yeslogic/fontconfig-rs/blob/master/examples/fc-list.rs)
+/// [fc-list example](https://github.com/yeslogic/fontconfig-rs/blob/master/fontconfig/examples/fc-list.rs)
 /// for an example of using `Pattern`.
 ///
 #[repr(C)]
@@ -422,7 +422,7 @@ impl<'fc> Pattern<'fc> {
 
     /// Get the best available match for this pattern, returned as a new pattern.
     ///
-    /// See [the fc-match example](https://github.com/yeslogic/fontconfig-rs/blob/master/examples/fc-match.rs)
+    /// See [the fc-match example](https://github.com/yeslogic/fontconfig-rs/blob/master/fontconfig/examples/fc-match.rs)
     /// for an example of using this function.
     #[doc(alias = "FcFontMatch")]
     pub fn font_match(&mut self) -> Result<Pattern<'_>, FontconfigError> {
@@ -787,7 +787,7 @@ impl<'fc, 'set> Deref for PatternRef<'fc, 'set> {
 /// using [Pattern::get_string] or [Pattern::get_int] on the returned patterns as wells as the
 /// convenience functions such as [Pattern::name] and [Pattern::filename].
 ///
-/// See [the fc-list example](https://github.com/yeslogic/fontconfig-rs/blob/master/examples/fc-list.rs)
+/// See [the fc-list example](https://github.com/yeslogic/fontconfig-rs/blob/master/fontconfig/examples/fc-list.rs)
 /// for an example of using this function.
 ///
 #[doc(alias = "FcFontList")]

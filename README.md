@@ -55,7 +55,7 @@ fn main() -> Result<(), FontconfigError> {
 
 For more advanced usage, see [list_fonts] and the [Pattern] type.
 
-See the [examples directory in the repository](https://github.com/yeslogic/fontconfig-rs/blob/master/examples/fc-list.rs)
+See the [examples directory in the repository](https://github.com/yeslogic/fontconfig-rs/tree/master/fontconfig/examples)
 for more examples.
 
 ### Cargo Features

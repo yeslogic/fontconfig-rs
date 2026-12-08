@@ -21,8 +21,8 @@ load the library at runtime rather than link at build time (useful for cross com
 
 See the [Fontconfig developer reference][1] for more information.
 
-[1]: http://www.freedesktop.org/software/fontconfig/fontconfig-devel/t1.html
-[homepage]: https://www.freedesktop.org/wiki/Software/fontconfig/
+[1]: https://www.freedesktop.org/software/fontconfig/fontconfig-devel/t1.html
+[homepage]: https://wiki.freedesktop.org/Software/fontconfig/
 
 Dependencies
 ============
@@ -94,12 +94,10 @@ Thanks to [Austin Bonander][abonander] for originally creating the
 `fontconfig` crate and [allowing us to publish ours under that
 name](https://github.com/abonander/fontconfig-rs/issues/9).
 
-[conrod]: https://github.com/PistonDevelopers/conrod
 [expat-sys]: https://crates.io/crates/expat-sys
 [fontconfig-sys]: https://crates.io/crates/fontconfig-sys
 [fontconfig]: https://crates.io/crates/fontconfig
-[gl]: https://github.com/PistonDevelopers/opengl_graphics
-[homepage]: https://www.freedesktop.org/wiki/Software/fontconfig/
+[homepage]: https://wiki.freedesktop.org/Software/fontconfig/
 [Prince]: https://www.princexml.com/
 [servo-fontconfig-sys]: https://crates.io/crates/servo-fontconfig-sys
 [servo-fontconfig]: https://crates.io/crates/servo-fontconfig
@@ -107,4 +105,3 @@ name](https://github.com/abonander/fontconfig-rs/issues/9).
 [yeslogic-fontconfig-sys]: https://crates.io/crates/yeslogic-fontconfig-sys
 [abonander]: https://github.com/abonander
 [dlopen]: https://pubs.opengroup.org/onlinepubs/9699919799/functions/dlopen.html
-[dlib]: https://crates.io/crates/dlib

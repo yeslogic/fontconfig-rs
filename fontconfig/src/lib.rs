@@ -7,8 +7,8 @@
 //!
 //! See the [Fontconfig developer reference][1] for more information.
 //!
-//! [1]: http://www.freedesktop.org/software/fontconfig/fontconfig-devel/t1.html
-//! [homepage]: https://www.freedesktop.org/wiki/Software/fontconfig/
+//! [1]: https://www.freedesktop.org/software/fontconfig/fontconfig-devel/t1.html
+//! [homepage]: https://wiki.freedesktop.org/Software/fontconfig/
 //!
 //! Dependencies
 //! ============
@@ -297,7 +297,7 @@ impl<'fc> Pattern<'fc> {
     ///
     /// See useful keys in the [fontconfig reference][1].
     ///
-    /// [1]: http://www.freedesktop.org/software/fontconfig/fontconfig-devel/x19.html
+    /// [1]: https://www.freedesktop.org/software/fontconfig/fontconfig-devel/x19.html
     #[doc(alias = "FcPatternAddString")]
     pub fn add_string(&mut self, name: &CStr, val: &CStr) -> Result<(), FontconfigError> {
         unsafe {
@@ -316,7 +316,7 @@ impl<'fc> Pattern<'fc> {
     ///
     /// See useful keys in the [fontconfig reference][1].
     ///
-    /// [1]: http://www.freedesktop.org/software/fontconfig/fontconfig-devel/x19.html
+    /// [1]: https://www.freedesktop.org/software/fontconfig/fontconfig-devel/x19.html
     #[doc(alias = "FcPatternAddInteger")]
     pub fn add_integer(&mut self, name: &CStr, val: c_int) -> Result<(), FontconfigError> {
         unsafe { ffi_dispatch!(LIB, FcPatternAddInteger, self.pat, name.as_ptr(), val).to_result() }
